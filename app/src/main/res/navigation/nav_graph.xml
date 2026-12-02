@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.kendrick.dicodingevent.ui.home.HomeFragment"
+        android:label="@string/title_home" />
+
+    <fragment
+        android:id="@+id/navigation_upcoming"
+        android:name="com.kendrick.dicodingevent.ui.list.EventListFragment"
+        android:label="@string/title_upcoming">
+        <argument
+            android:name="active"
+            android:defaultValue="1"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_finished"
+        android:name="com.kendrick.dicodingevent.ui.list.EventListFragment"
+        android:label="@string/title_finished">
+        <argument
+            android:name="active"
+            android:defaultValue="0"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_favorite"
+        android:name="com.kendrick.dicodingevent.ui.favorite.FavoriteFragment"
+        android:label="@string/title_favorite" />
+
+    <fragment
+        android:id="@+id/navigation_setting"
+        android:name="com.kendrick.dicodingevent.ui.setting.SettingFragment"
+        android:label="@string/title_setting" />
+</navigation>
